@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FK Restaurant</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+   
+    <div class="logo">🍽️ <span>FK</span></div>
+    <h1 class="company-name">Flavor Kingdom</h1>
+   <input type="text" id="searchInput" placeholder="Search your favorite dish...">
+   <div id="popupMessage" style="
+  display: none;
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #ff5555;
+  color: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  font-size: 18px;
+  z-index: 9999;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+">
+  ❌ Sorry! This dish is not available.
+</div>
+
+
+  </header>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <div class="about-container">
+      <img src="images/Rcompany.jpg" alt="Company" class="about-img" />
+      <div class="about-text">
+        <h2>About Flavor Kingdom</h2>
+        <p>Established in 2010, we've completed 15 successful years with 100+ popular dishes. Thanks to our customers for helping us grow.</p>
+      </div>
+    </div>
+  </section>
+<main class="dish-container" id="dishContainer">
+    <!-- Cards will be generated via JS -->
+  </main>
+
+ <div class="dish-container">
+  <div class="dish-card" onclick="showPopup('images/Malai.jpg', 'Biryani', 'PKR 550', 'Quantity: 1 plate', 'Quality: Excellent')">
+    <img src="images/Malai.jpg" alt="Biryani">
+    <p class="dish-name">Malai Boti</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+
+   <div class="dish-card" onclick="showPopup('images/Chicken Biryani.jpg', 'Biryani', 'PKR 400', 'Quantity: 1 plate', 'Quality: Excellent')">
+    <img src="images/Chicken Biryani.jpg" alt="Biryani">
+    <p class="dish-name">Chicken Biryani</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+ 
+   <div class="dish-card" onclick="showPopup('images/Grilled.jpg', 'Biryani', 'PKR 750', 'Quantity: 1 plate', 'Quality: Excellent')">
+    <img src="images/Grilled.jpg" alt="Biryani">
+    <p class="dish-name">Grilled Fish</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+ <div class="dish-card" onclick="showPopup('images/Special Biryani.jpg', 'Biryani', 'PKR 650', 'Quantity: 1 plate', 'Quality: Excellent')">
+    <img src="images/Special Biryani.jpg" alt="Biryani">
+    <p class="dish-name">Special Biryani</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+   <div class="dish-card" onclick="showPopup('images/Tikka.jpg', 'Biryani', 'PKR 350', 'Quantity: 1 plate', 'Quality: Excellent')">
+    <img src="images/Tikka.jpg" alt="Biryani">
+    <p class="dish-name">Tikka Boti</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+     <div class="dish-card" onclick="showPopup('images/Handi.jpg', 'Biryani', 'PKR 1200', 'Quantity: 1 plate', 'Quality: Excellent')">
+    <img src="images/Handi.jpg" alt="Biryani">
+    <p class="dish-name">Chicken Handi</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+  
+    <div class="dish-card" onclick="showPopup('images/burger.jpg', 'Burger', 'PKR 450', 'Quantity: 1 plate', 'Quality: Very Good')">
+    <img src="images/burger.jpg" alt="Burger">
+    <p class="dish-name">Burger</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+   <div class="dish-card" onclick="showPopup('images/Seekh Kabab.jpg', 'Burger', 'PKR 550', 'Quantity: 1 plate', 'Quality: Very Good')">
+    <img src="images/Seekh Kabab.jpg" alt="Burger">
+    <p class="dish-name">Seekh Kabab</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+   <div class="dish-card" onclick="showPopup('images/Pizza Fries.jpg', 'Burger', 'PKR 650', 'Quantity: 1 plate', 'Quality: Very Good')">
+    <img src="images/Pizza Fries.jpg" alt="Burger">
+    <p class="dish-name">Pizza Fries</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+   <div class="dish-card" onclick="showPopup('images/Fries.jpg', 'Burger', 'PKR 350', 'Quantity: 1 plate', 'Quality: Very Good')">
+    <img src="images/Fries.jpg" alt="Burger">
+    <p class="dish-name">French Fries</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+   <div class="dish-card" onclick="showPopup('images/zinger-burger.jpg', 'Burger', 'PKR 550', 'Quantity: 1 plate', 'Quality: Very Good')">
+    <img src="images/zinger-burger.jpg" alt="Burger">
+    <p class="dish-name">Zinger Burger</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+   <div class="dish-card" onclick="showPopup('images/Chicken Chowmen.jpg', 'Burger', 'PKR 550', 'Quantity: 1 plate', 'Quality: Very Good')">
+    <img src="images/Chicken Chowmen.jpg" alt="Burger">
+    <p class="dish-name">Chicken Chowman</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+   <div class="dish-card" onclick="showPopup('images/Special Burger.png', 'Burger', 'PKR 750', 'Quantity: 1 plate', 'Quality: Very Good')">
+    <img src="images/Special Burger.png" alt="Burger">
+    <p class="dish-name">Special Burger</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+  <div class="dish-card" onclick="showPopup('images/pizza.jpeg', 'Pizza', 'PKR 1250', 'Quantity: 1 medium', 'Quality: Excellent')">
+    <img src="images/pizza.jpeg" alt="Pizza">
+    <p class="dish-name">Pizza</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+   <div class="dish-card" onclick="showPopup('images/Karahi Ghost.jpg', 'Pizza', 'PKR 1450', 'Quantity: 1 medium', 'Quality: Excellent')">
+    <img src="images/Karahi Ghost.jpg" alt="Pizza">
+    <p class="dish-name">Karahi Ghost</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+  <div class="dish-card" onclick="showPopup('images/Bar B.Q Platter.jpg', 'Pizza', 'PKR 1350', 'Quantity: 1 medium', 'Quality: Excellent')">
+    <img src="images/Bar B.Q Platter.jpg" alt="Pizza">
+    <p class="dish-name">Bar-B.Q Platter</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+   <div class="dish-card" onclick="showPopup('images/Haleem.jpg', 'Pizza', 'PKR 450', 'Quantity: 1 medium', 'Quality: Excellent')">
+    <img src="images/Haleem.jpg" alt="Pizza">
+    <p class="dish-name">Haleem</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+     <div class="dish-card" onclick="showPopup('images/Beef Paya.jpg', 'Pizza', 'PKR 1150', 'Quantity: 1 medium', 'Quality: Excellent')">
+    <img src="images/Beef Paya.jpg" alt="Pizza">
+    <p class="dish-name">Beef Paya</p>
+     <button class="order-btn">Order Now</button>
+  </div>
+</div>
+
+
+<!-- Fullscreen Popup -->
+<div id="popupCard" class="popup-card">
+  <span class="close-btn" onclick="hidePopup()">&times;</span>
+  <img id="popupImg" src="" alt="Dish Image" />
+  <div class="popup-details" id="popupDetails">
+    <h2 id="dishName"></h2>
+    <p id="dishPrice"></p>
+    <p id="dishQuantity"></p>
+    <p id="dishQuality"></p>
+      <button class="order-btn">Order Now</button>
+  </div>
+</div>
+
+
+
+<footer>
+  <div class="footer-section">
+    <div>
+      <h4>📍 Location</h4>
+      <p>Karachi, Pakistan</p>
+      <!-- Embedded Google Map -->
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14475.278218513297!2d67.0249469!3d24.8607341!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33db195f4c34f%3A0x8280c7fc408f31de!2sKarachi%2C%20Pakistan!5e0!3m2!1sen!2s!4v1628774635692!5m2!1sen!2s"
+          width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+    <div>
+      <h4>📞 Contact</h4>
+      <p>+92-312-1234567</p>
+      <p>Email: info@flavorkingdom.pk</p>
+    </div>
+
+    <div>
+      <h4>🔗 Quick Links</h4>
+      <a href="#">Home</a> | <a href="#">Menu</a> | <a href="#">Deals</a> | <a href="#">About Us</a>
+    </div>
+
+    <div>
+      <h4>🌐 Follow Us</h4>
+      <div class="social">
+        <a href="https://www.facebook.com/"><i>🌐</i></a>
+        <a href="https://www.instagram.com/"><i>📘</i></a>
+        <a href="https://www.youtube.com/"><i>📸</i></a>
+      </div>
+    </div>
+  </div>
+
+  <p class="footer-note">© 2025 Flavor Kingdom. All rights reserved.</p>
+</footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
